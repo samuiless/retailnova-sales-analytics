@@ -1,0 +1,28 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code local settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Dataset files (license not yet verified)
+data/raw/*.csv
+data/processed/*.csv
+data/raw/*.zip
+
+# Temporary files
+*.tmp
+*.log

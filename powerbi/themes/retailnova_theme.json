@@ -1,0 +1,41 @@
+{
+    "name": "RetailNova Corporate Analytics",
+    "dataColors": [
+        "#0D9488",
+        "#2563EB",
+        "#6366F1",
+        "#0891B2",
+        "#D97706",
+        "#64748B",
+        "#16A34A",
+        "#DC2626"
+    ],
+    "background": "#FFFFFF",
+    "foreground": "#0F172A",
+    "tableAccent": "#0D9488",
+    "good": "#16A34A",
+    "neutral": "#D97706",
+    "bad": "#DC2626",
+    "textClasses": {
+        "callout": {
+            "fontFace": "Segoe UI",
+            "fontSize": 28,
+            "color": "#0F172A"
+        },
+        "title": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 14,
+            "color": "#0F172A"
+        },
+        "header": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 12,
+            "color": "#0F172A"
+        },
+        "label": {
+            "fontFace": "Segoe UI",
+            "fontSize": 11,
+            "color": "#64748B"
+        }
+    }
+}

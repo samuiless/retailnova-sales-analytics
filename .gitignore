@@ -1,11 +1,12 @@
-
-# Python virtual environment
+# Python virtual environments
 .venv/
 venv/
 
 # Python temporary files
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
 
 # Environment variables and secrets
 .env
@@ -18,11 +19,27 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Dataset files (license not yet verified)
-data/raw/*.csv
-data/processed/*.csv
-data/raw/*.zip
+# Dataset files (redistribution permissions unverified)
+data/
+
+# Power BI private files
+*.pbix
+*.pbit
+
+# Private metadata exports
+*.tsv
+
+# Private report exports
+*.pdf
+
+# Database backups
+*.dump
+*.backup
+*.bak
 
 # Temporary files
 *.tmp
 *.log
+
+# Private directories
+RetailNova_Private/
